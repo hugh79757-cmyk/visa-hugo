@@ -1,0 +1,22 @@
+# visa-hugo SEO/GEO information
+# Site: https://visa.techpawz.com/
+
+## Site topic
+Up-to-date English-language visa requirements for 199 countries.
+Covers visa-free access, e-visas, visa on arrival, and application guides.
+
+## Main paths
+- / : Home (latest guides)
+- /posts/ : All posts
+- /posts/<slug>/ : Individual country visa guide
+- /categories/ : Posts by category
+- /tags/ : Posts by tag
+
+## Sitemap
+- /sitemap.xml : All post URLs and modification dates
+- /index.xml : RSS feed
+
+## SEO/GEO metadata
+- Home: WebSite + Organization JSON-LD, meta description, og:image fallback
+- Posts: Article + BreadcrumbList JSON-LD (title/description/datePublished/dateModified/permalink/image)
+- Default image: /og-default.jpg

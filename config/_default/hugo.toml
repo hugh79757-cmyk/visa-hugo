@@ -11,3 +11,6 @@ enableRobotsTXT = true
 [taxonomies]
   tag = "tags"
   category = "categories"
+
+[params]
+description = "Up-to-date visa requirements for 199 countries. Visa-free access, e-visas, visa on arrival, and application guides."
