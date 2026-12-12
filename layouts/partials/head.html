@@ -138,3 +138,5 @@
 {{- if .Params.dateModified }}<meta property="article:modified_time" content="{{ .Params.dateModified }}"/>{{ end }}
 {{- end }}
 {{- /* End Open Graph Tags */ -}}
+{{- /* Canonical */ -}}
+<link rel="canonical" href="{{ .Permalink }}"/>
