@@ -140,3 +140,6 @@
 {{- /* End Open Graph Tags */ -}}
 {{- /* Canonical */ -}}
 <link rel="canonical" href="{{ .Permalink }}"/>
+
+{{- /* Restore Blowfish CSS/JS dropped when custom head.html overrides theme head */ -}}
+{{- partial "theme-assets.html" . -}}
